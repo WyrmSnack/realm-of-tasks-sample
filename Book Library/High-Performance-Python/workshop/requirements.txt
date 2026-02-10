@@ -1,0 +1,2 @@
+# High Performance Python - Workshop
+numpy>=1.21.0

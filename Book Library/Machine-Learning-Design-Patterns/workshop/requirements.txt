@@ -1,0 +1,3 @@
+# ML Design Patterns - Workshop
+scikit-learn>=1.0.0
+pandas>=1.3.0

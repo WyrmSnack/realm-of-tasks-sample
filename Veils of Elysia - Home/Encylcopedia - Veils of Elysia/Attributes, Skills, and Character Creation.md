@@ -1,0 +1,254 @@
+Core Attributes:
+- Leadership: Ability to inspire and lead others in hardship and battle.
+- Combat: Proficiency in martial ability and a measure of physicality. 
+- Wisdom: Measure that represents insightfulness, judgment skills, and worldly knowledge.
+- Agility: Indicates movement speed and dexterity.
+- Endurance: Pertains to constitution, physical, and mental stamina.
+- Tactics: Ability to plan and execute complex strategies.
+- Governance: Skill in management of people, cities, and regions.
+- Diplomacy: Aptitude for negotiation and personal/public relations.
+- Economy: Understanding of resource management and trade.
+- Culture: Appreciation, participation in, and promotion of  arts and traditions.
+- Exploration: Competence in discovery of new areas and navigating terrain.
+
+Skill List:
+- Magical Artillery
+- Siege Engineering
+- Fortification Design
+- Terrain Analysis
+- Berserker Tactics
+- Close-Quarters Combat
+- Supply Chain Optimization
+- Scouting
+- Illusion Crafting
+- Ambush Planning
+- Alliance Negotiation
+- Espionage
+- Arcane Runes
+- Metallurgy 
+- Golem Construction
+- Drone Piloting
+- Spirit Binding
+- Sentient Armor
+- Anti-Magic Tactics
+- Interrogation
+- Mass Persuasion
+- Cursed Broadcast
+- Stealth Infiltration
+- Assassination
+- Titan Construction
+- Repair Drones
+- Airship Navigation
+- Aerial Combat
+- Explosive Brewing
+- Potion Crafting
+- Treaty Drafting
+- Oath Enforcement
+- Smuggling
+- Price Fixing
+- Religious Zeal
+- Fanatic Recruitment
+- Ancient Decryption 
+- Research Theft
+- Memory Alteration
+- Cursed Scrollcraft
+- Scrying Networks
+- Decryption 
+- Disease Engineering
+- Crop Blight
+- Cursed Weaponry
+- Madness Infusion
+- Fear Projection
+- Mental Domination
+- Aerial Maneuvers
+- Dive Bombing
+- Siege Tank Piloting
+- Crush Tactics
+- Hit-and-Raid Tactics
+- Lightning Strikes
+- Stealth Infiltration 
+- Lockpicking
+- Structural Sabotage 
+- Trap Setting
+- Silent Assassination
+- Poison Crafting
+- Ecological Engineering 
+- Irrigation
+- Disease Control
+- Soil Purification
+- Resource Extraction
+- Labor Organization
+- Religious Conversion
+- Cultural Erasure
+- Holy Site Destruction
+- Power Theft
+- Megastructure Engineering 
+- Faith Amplification 
+- Historical Revision
+- Legend Crafting
+- Identity Forgery
+- Court Infiltration 
+- Rebellious Ballads
+- Loyalty Manipulation
+- Currency Alchemy
+- Hyperinflation
+- Smuggling Networks
+- Embargo Enforcement 
+- Magical Debt Pacts
+- Resource Leeching
+- Edict Crafting
+- Legal Enforcement
+- Conflict Resolution
+- Truce Negotiation
+- Public Executions
+- Enchanted Restraints
+- Floating Districts
+- Aerial Infrastructure
+- Subterranean Networks
+- Smuggling Tunnels
+- Magical Wards
+- City Defense Systems
+- Weather Manipulation
+- Naval Sabotage
+- Blockade Evasion
+- Sea Navigation
+- Sea Monster Domestication
+- Reef Warfare
+- Curriculum Design
+- Indoctrination
+- Magical Linguistics
+- Encryption
+- Truth Campaigns
+- Literary Drives
+- Militia Training
+- Disaster Response
+- Labor Unionization
+- Strike Coordination
+- Land Purification
+- Trauma Healing
+- Cultural Festivals
+- Assimilation Rituals
+- Refugee Resettlement 
+- Population Luring
+- Cultural Exchange
+- Artistic Espionage
+
+Personality Traits:
+- Ambitious
+- Zealous
+- Pragmatic
+- Corrupt
+- Idealistic
+- Militarist
+- Diplomatic
+- Charismatic
+- Cynical
+- Innovative
+- Traditionalist
+- Expansionist 
+- Xenophobic 
+- Egalitarian 
+- Authoritarian
+- Spiritualist
+- Materialist
+- Vengeful
+- Pacifist 
+
+Magical Studies:
+- Blood Magic
+- Nature Magic
+- Restorative Magic
+- Runic Magic
+- Elemental Stones and Crystals
+- Void Magic
+- Power Magic
+- Illusion Magic
+- Shadow Magic
+- Alchemy
+- Arcane Weaving
+- Glyphcraft
+- Gearing
+- Herbalism
+- Enchantment
+- Dreamwalking
+- Chronomancy
+- Prophetic Magic
+- Psionics
+- Celestial Magic
+- Rituals & Sacrifices
+
+Industries:
+- Dark Forging
+- Torpedo Assembly Plants
+- Plasma Refinement Labs
+- Mana Stabilizing Platforms
+- Golem Foundries
+- Arcane Energy Facilities
+- Grenade Foundries
+- Siege Engine Workshops
+- Heavy Shipyards
+- Alchemical Refineries
+- Marine Equipment Yards
+- Void Refinement Labs
+- Antimagic Smithing
+- Arcane Engineering
+- Heavy Forging
+- Crystal Refining
+- Mana Blade Foundries
+- Arcane Shield Generators
+- Celestial Research Halls
+- Stellar Harvesting
+- Magical Research Institutes
+- Lunar Crystal Mining
+- Chariot Workshops
+- Temporal Labs
+- Psionic Enhancement Centers
+- Stealth Technology Workshops
+- Shadow Forge
+- Bowcrafting Facilities
+- Construction Tool Foundries
+- Crossbow Construction 
+- Firearm Foundries
+- Titan Construction Facilities
+- Earthquake Calibration Labs
+- Starstone Crafting
+- Defensive Enchantment 
+- Grenade Assembly Lines
+- Runeblade Forging
+- Multi-platform Workshops
+- Summoning Labs
+- Spear and Shield Foundries
+- Solar Energy Crafting
+- Tactical Shipyards
+- Lance Crafting
+- Explosive Foundries
+- Cavalry Armor Crafting
+- Pyrotechnic Labs
+- Inferno Engine Foundries
+- Volcanic Weapon Engineering
+- Fireproofing Labs
+- Carriage Foundries
+- Ice Crafting
+- Siege Mechanism Workshops
+- Polearm Smithing
+- Elemental Refinement Yards
+- Aerial Crafting Facilities
+- Weather Manipulation Labs
+- Bowcrafting Workshops
+- Lunar Weapon Workshops
+- Celestial Infusion Facilities
+- Rifle Smithing
+- Enchantment
+- Ballista Construction Yards
+- Shield Foundries
+- Golem Workshops
+- Solar Energy Labs
+- Recon Tool Workshops
+- Cannon Foundries
+- Rune Etching
+- Stealth Technology Workshops
+- Sonic Weapon Labs
+- Energy Integration Factories
+- Stealth Craft Facilities
+- Submersible Engineering
+- Alchemical Refineries

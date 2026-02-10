@@ -1,0 +1,363 @@
+# Artificial Intelligence with Python Cookbook
+
+## Synopsis
+
+Artificial Intelligence with Python Cookbook provides proven recipes for applying AI algorithms and deep learning techniques using TensorFlow 2.x and PyTorch 1.6. This practical cookbook helps you solve real-world AI problems with Python by leveraging popular libraries and frameworks. The book covers a wide range of topics from basic machine learning to advanced deep learning applications, including image processing, natural language processing, reinforcement learning, and production deployment strategies.
+
+## Table of Contents
+
+**Preface**  1
+
+**Chapter 1: Getting Started with Artificial Intelligence in Python**  9
+- Technical requirements  9
+- Setting up a Jupyter environment  10
+  - Getting ready  10
+  - How to do it...  11
+    - Installing libraries with Google Colab  11
+    - Self-hosting a Jupyter Notebook environment  12
+  - How it works...  15
+  - There's more...  15
+  - See also  16
+- Getting proficient in Python for AI  17
+  - Getting ready  18
+  - How to do it...  19
+    - Obtaining the history of Jupyter commands and outputs  19
+      - Execution history  20
+      - Outputs  20
+    - Auto-reloading packages  20
+    - Debugging  21
+    - Timing code execution  22
+    - Displaying progress bars  23
+    - Compiling your code  24
+    - Speeding up pandas DataFrames  26
+    - Parallelizing your code  27
+  - See also  29
+- Classifying in scikit-learn, Keras, and PyTorch  30
+  - Getting ready  30
+  - How to do it...  31
+    - Visualizing data in seaborn  32
+    - Modeling in scikit-learn  34
+    - Modeling in Keras  36
+    - Modeling in PyTorch  43
+  - How it works...  46
+    - Neural network training  46
+    - The SELU activation function  50
+    - Softmax activation  50
+    - Cross-entropy  50
+  - See also  51
+- Modeling with Keras  52
+  - Getting ready  53
+  - How to do it...  54
+  - Data loading and preprocessing  55
+  - Model training  63
+  - How it works...  67
+    - Maximal information coefficient  67
+    - Data generators  68
+    - Permutation importance  69
+  - See also  69
+
+**Chapter 2: Advanced Topics in Supervised Machine Learning**  71
+- Technical requirements  72
+- Transforming data in scikit-learn  72
+  - Getting ready  73
+  - How to do it...  74
+    - Encoding ranges numerically  74
+    - Deriving higher-order features  77
+    - Combining transformations  79
+  - How it works...  81
+  - There's more...  82
+  - See also  83
+- Predicting house prices in PyTorch  83
+  - Getting ready  83
+  - How to do it...  86
+  - How it works...  93
+  - There's more...  94
+  - See also  96
+- Live decisioning customer values  97
+  - Getting ready  97
+  - How to do it...  98
+  - How it works...  101
+    - Active learning  102
+    - Hoeffding Tree  102
+    - Class weighting  102
+  - See also  103
+- Battling algorithmic bias  103
+  - Getting ready  104
+  - How to do it...  106
+  - How it works...  114
+  - There's more...  115
+  - See also  118
+- Forecasting CO2 time series  119
+  - Getting ready  119
+  - How to do it...  120
+    - Analyzing time series using ARIMA and SARIMA  122
+  - How it works...  124
+  - There's more...  127
+  - See also  128
+
+**Chapter 3: Patterns, Outliers, and Recommendations**  131
+- Clustering market segments  131
+  - Getting ready  132
+  - How to do it...  132
+  - How it works...  133
+  - There's more...  138
+  - See also  140
+- Discovering anomalies  142
+  - Getting ready  143
+  - How to do it...  143
+  - How it works...  144
+    - k-nearest neighbors  151
+    - Isolation forest  151
+    - Autoencoder  151
+  - See also  152
+- Representing for similarity search  152
+  - Getting ready  153
+  - How to do it...  154
+    - Baseline - string comparison functions  155
+    - Bag-of-characters approach  156
+    - Siamese neural network approach  157
+  - How it works...  161
+- Recommending products  162
+  - Getting ready  162
+  - How to do it...  164
+  - How it works...  166
+    - Precision at k  167
+    - Matrix factorization  167
+    - The lightfm model  168
+  - See also  168
+- Spotting fraudster communities  169
+  - Getting ready  169
+  - How to do it...  170
+    - Creating an adjacency matrix  170
+    - Community detection algorithms  171
+    - Evaluating the communities  172
+  - How it works...  174
+    - Graph community algorithms  174
+      - Louvain algorithm  174
+      - Girvan-Newman algorithm  175
+    - Information entropy  175
+  - There's more...  175
+  - See also  177
+
+**Chapter 4: Probabilistic Modeling**  179
+- Technical requirements  180
+- Predicting stock prices with confidence  180
+  - Getting ready  180
+  - How to do it...  181
+  - How it works...  185
+    - Featurization  185
+    - Platt scaling  186
+    - Isotonic regression  187
+    - Naive Bayes  187
+  - See also  188
+- Estimating customer lifetime value  189
+  - Getting ready  189
+  - How to do it...  189
+  - How it works...  191
+    - The BG/NBD model  192
+    - The Gamma-Gamma model  192
+  - See also  192
+- Diagnosing a disease  193
+  - Getting ready  193
+  - How to do it...  194
+  - How it works...  199
+    - Aleatoric uncertainty  199
+    - Negative log-likelihood  200
+    - Bernoulli distribution  200
+    - Metrics  200
+  - See also  201
+- Stopping credit defaults  201
+  - Getting ready  201
+  - How to do it...  202
+  - How it works...  206
+    - Epistemic uncertainty  206
+  - See also  207
+
+**Chapter 5: Heuristic Search Techniques and Logical Inference**  209
+- Making decisions based on knowledge  209
+  - Getting ready  210
+  - How to do it...  210
+    - Logical reasoning  211
+    - Knowledge embedding  211
+  - How it works...  215
+    - Logical reasoning  216
+    - Logic provers  217
+    - Knowledge embedding  217
+    - Graph embedding with Walklets  217
+  - See also  218
+- Solving the n-queens problem  220
+  - Getting ready  220
+  - How to do it...  221
+    - Genetic algorithm  221
+    - Particle swarm optimization  225
+    - SAT solver  229
+  - How it works...  231
+    - Genetic algorithm  231
+    - Particle swarm optimization  233
+    - SAT solver  234
+  - See also  236
+- Finding the shortest bus route  236
+  - Getting ready  236
+  - How to do it...  237
+    - Simulated annealing  237
+    - Ant colony optimization  239
+  - How it works...  240
+    - Simulated annealing  241
+    - Ant colony optimization  241
+  - See also  242
+- Simulating the spread of a disease  243
+  - Getting ready  243
+  - How to do it...  244
+  - How it works...  251
+  - There's more...  253
+  - See also  254
+- Writing a chess engine with Monte Carlo tree search  254
+  - Getting ready  254
+  - How to do it...  255
+    - Tree search  255
+    - Implementing a node  257
+    - Playing chess  258
+  - How it works...  260
+  - There's more...  261
+  - See also  262
+
+**Chapter 6: Deep Reinforcement Learning**  263
+- Technical requirements  264
+- Optimizing a website  264
+  - How to do it...  264
+  - How it works...  270
+  - See also  272
+- Controlling a cartpole  272
+  - Getting ready  273
+  - How to do it...  273
+  - How it works...  279
+  - There's more...  280
+    - Watching our agents in the environment  280
+    - Using the RLlib library  281
+  - See also  281
+- Playing blackjack  282
+  - Getting ready  282
+  - How to do it...  283
+  - How it works...  289
+  - See also  291
+
+**Chapter 7: Advanced Image Applications**  293
+- Technical requirements  293
+- Recognizing clothing items  293
+  - Getting ready  295
+  - How to do it...  295
+    - Difference of Gaussians  296
+    - Multilayer perceptron  297
+    - LeNet5  299
+    - MobileNet transfer learning  301
+  - How it works...  302
+    - Difference of Gaussian  303
+    - LeNet5  303
+    - MobileNet transfer learning  304
+  - See also  305
+- Generating images  306
+  - Getting ready  306
+  - How to do it...  306
+  - How it works...  313
+  - See also  314
+- Encoding images and style  314
+  - Getting ready  315
+  - How to do it...  315
+  - How it works...  324
+  - See also  326
+
+**Chapter 8: Working with Moving Images**  327
+- Technical requirements  328
+- Localizing objects  328
+  - Getting ready  328
+  - How to do it...  329
+  - How it works...  332
+  - There's more...  333
+  - See also  334
+- Faking videos  335
+  - Getting ready  335
+  - How to do it...  336
+  - How it works...  338
+  - See also  341
+  - Deep fakes  341
+  - Detection of deep fakes  342
+
+**Chapter 9: Deep Learning in Audio and Speech**  343
+- Technical requirements  343
+- Recognizing voice commands  344
+  - Getting ready  344
+  - How to do it...  344
+  - How it works...  344
+  - See also  345
+- Synthesizing speech from text  351
+  - Getting ready  351
+  - How to do it...  351
+  - How it works...  352
+    - Deep Convolutional Networks with Guided Attention  353
+    - WaveGAN  355
+  - There's more...  355
+  - See also  356
+- Generating melodies  357
+  - Getting ready  357
+  - How to do it...  358
+  - How it works...  359
+  - See also  359
+
+**Chapter 10: Natural Language Processing**  367
+- Technical requirements  368
+- Classifying newsgroups  368
+  - Getting ready  368
+  - How to do it...  369
+    - Bag-of-words  370
+    - Word embeddings  370
+    - Custom word embeddings  372
+  - How it works...  373
+    - The CBOW algorithm  374
+    - TFIDF  375
+  - There's more...  375
+  - See also  377
+- Chatting to users  378
+  - Getting ready  379
+  - How to do it...  379
+  - How it works...  383
+    - ELIZA  383
+    - Eywa  384
+  - See also  385
+- Translating a text from English to German  386
+  - Getting ready  386
+  - How to do it...  387
+  - How it works...  398
+  - There's more...  400
+  - See also  400
+- Writing a popular novel  402
+  - Getting ready  402
+  - How to do it...  403
+  - How it works...  406
+  - See also  407
+
+**Chapter 11: Artificial Intelligence in Production**  409
+- Technical requirements  409
+- Visualizing model results  410
+  - Getting ready  410
+  - How to do it...  410
+    - Streamlit hello-world  410
+    - Creating our data app  411
+  - How it works...  418
+  - See also  419
+- Serving a model for live decisioning  420
+  - Getting ready  420
+  - How to do it...  421
+  - How it works...  425
+  - Monitoring  426
+  - See also  427
+- Securing a model against attack  428
+  - Getting ready  429
+  - How to do it...  429
+  - How it works...  436
+    - Differential privacy  437
+    - Private aggregation of teacher ensembles  438
+  - See also  439
+
+**Other Books You May Enjoy**  441
+
+**Index**  445

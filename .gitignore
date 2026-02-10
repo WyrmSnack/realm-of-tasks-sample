@@ -1,0 +1,72 @@
+# Secrets – never commit
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.realm-ports.env
+
+# Virtual environments
+venv/
+.venv/
+venv311/
+cli-venv/
+env/
+ENV/
+*-venv/
+*_venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.next/
+coverage/
+
+# IDE and editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large / binary (optional – relax if you need these in repo)
+*.zip
+*.tar.gz
+*.aseprite
+*.ico
+
+# Logs
+*.log
+logs/
+
+# Cursor – local data (optional)
+.cursor/
+
+# Test outputs
+test_results_output.txt
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Reduce repo size – large GPT-Vault workspace (~36k+ files)
+GPT-Vault/workspace/

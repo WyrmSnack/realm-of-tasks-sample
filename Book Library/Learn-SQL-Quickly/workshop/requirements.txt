@@ -1,0 +1,2 @@
+# Learn SQL Quickly - Workshop
+# Uses sqlite3 (stdlib)

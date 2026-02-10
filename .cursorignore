@@ -1,0 +1,53 @@
+# Virtual environments (keeping venv311, but excluding from indexing)
+**/venv311/
+**/venv/
+**/.venv/
+**/cli-venv/
+**/env/
+**/ENV/
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+
+# Node modules (if any)
+**/node_modules/
+
+# Build artifacts
+**/build/
+**/dist/
+**/*.egg-info/
+
+# Large binary files
+**/*.ico
+**/*.zip
+**/*.tar.gz
+**/*.aseprite
+
+# IDE and editor files
+**/.vscode/
+**/.idea/
+
+# Log files
+**/*.log
+**/logs/
+
+# Allow debug-mode logs under .cursor/
+**/.cursor/**
+!**/.cursor/
+!**/.cursor/debug.log
+!**/.cursor/*.log
+!**/.cursor/**/*.log
+
+# Test outputs
+**/test_results_output.txt
+
+# OS files
+**/.DS_Store
+**/Thumbs.db
+

@@ -1,0 +1,75 @@
+Sources
+
+- Shaun Spalding
+	- Complete Platformer
+	- Action RPG
+	- First GameMaker Game
+	- GameMaker Studio 2 Tutorials
+
+- Brandon James Greer
+	- Sprite Analysis
+	- Concept-to-Completion Pixel Art
+	- Pixel Art Timelapses
+	- Getting Started with Pixel Art
+
+- AdamCYounis
+	- Pixel Art Class
+	
+- FriendlyCosmonaut
+	- DEpth System
+	- 8 Direcctional Motion
+	- Quest System
+	- Cutscenes
+	- Menus
+	- Farming RPG
+	- Textboxes
+
+- HeartBeast
+	- 2d hack and slash game
+	- RTS Tutorial
+	- Particles
+	- Networking
+
+- 1up Indie
+	- Misc one-off tutorials
+
+- GameMakerStation
+	- Crafting
+	- One-off tutorials
+
+- Pixelated Pope
+	- GM Anatomy
+	- Game Resolution
+	- Tutorials
+	- Parallax Scrolling
+
+- Ask Gamedev
+	- Business and tips
+
+- Stefan Randa
+	- Game Development 
+
+- DragoniteSpam
+	- GameMaker Studio 2.3
+	- 3d in GameMaker
+	- Tools in GameMaker
+	- GameMAaker Chess
+
+- LetsLEarnThisTogether
+	- GMS 2 Cameras
+	- General Game Developer 
+	- Beginner GMS2 Tutorials
+	- Amazing Functions
+
+- GameMaker Rob
+	- Isometric Tactics Battle
+	- Monster Breeding Tutorial
+	- Classic RPG battle system
+
+- GameMaker Casts
+	- How do i?
+
+- SamSpadeGameDev
+	- Learn to code in GMS2
+	
+ 

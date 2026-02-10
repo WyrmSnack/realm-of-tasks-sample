@@ -1,0 +1,16 @@
+---
+description: Template for Architect-created rules. Architect replaces this with goal-specific rules.
+globs: "**/*"
+alwaysApply: false
+---
+
+# Workshop Rule Template
+
+This file is a placeholder. The Architect agent will create rules in `.cursor/rules/` when you run the Architect prompt with your goal.
+
+Rules created by the Architect will:
+- Apply when working on files relevant to your goal
+- Enforce conventions (naming, structure, patterns)
+- Guide agents toward consistent output
+
+The Architect reads from `cursor-templates/rules/` and writes to `.cursor/rules/`. Create `.cursor/rules/` if it does not exist.

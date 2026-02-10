@@ -1,0 +1,7 @@
+1. [[Arboreal]]
+2. [[Herbaceous]]
+3. [[Fungal]]
+4. [[Floral]]
+5. [[Fructiferous]]
+6. [[Viney]]
+7. [[Thorny]]

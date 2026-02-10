@@ -1,0 +1,3 @@
+# Building Evolutionary Architecture - Workshop
+# Conceptual; minimal deps
+pytest>=7.0.0

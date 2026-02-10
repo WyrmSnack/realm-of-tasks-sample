@@ -1,0 +1,7 @@
+1. [[Leonine]]
+2. [[Vulpine]]
+3. [[Lupine]]
+4. [[Ursine]]
+5. [[Rodentine]]
+6. [[Feline]]
+7. [[Canine]]

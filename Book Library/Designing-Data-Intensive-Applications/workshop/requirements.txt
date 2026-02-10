@@ -1,0 +1,5 @@
+# Designing Data-Intensive Applications - Workshop Dependencies
+# Install with: pip install -r requirements.txt
+
+# DDIA Workshop - sqlite3, json are stdlib
+jsonschema>=4.0.0

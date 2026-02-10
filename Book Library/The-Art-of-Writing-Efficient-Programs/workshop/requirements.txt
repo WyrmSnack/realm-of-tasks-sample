@@ -1,0 +1,3 @@
+# The Art of Writing Efficient Programs - Workshop
+# Python adaptation of Pikus's C++ concepts
+numpy>=1.21.0

@@ -1,0 +1,217 @@
+{
+  "main": {
+    "id": "6a0aba63fc4a5fb2",
+    "type": "split",
+    "children": [
+      {
+        "id": "6c4cfe27b92011df",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "87fe2d76e984de33",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6b0bf287917c4cd1",
+    "type": "split",
+    "children": [
+      {
+        "id": "eeec2310aaefc158",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "412f6d027b001a7a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "9369a1f91329a30b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tags",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "45d209d8138c1ddf",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 211.5
+  },
+  "right": {
+    "id": "cbe41739a13f716e",
+    "type": "split",
+    "children": [
+      {
+        "id": "f7ac75638371512e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1e900458435129a2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "The Southern Realms (Vorthmyrhaal, Drákorynth, and The Leviathans).md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for The Southern Realms (Vorthmyrhaal, Drákorynth, and The Leviathans)"
+            }
+          },
+          {
+            "id": "22ea79688b39f708",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Art.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Art"
+            }
+          },
+          {
+            "id": "07603b5200e7c152",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "750cafe86da8b10a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "The Southern Realms (Vorthmyrhaal, Drákorynth, and The Leviathans).md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of The Southern Realms (Vorthmyrhaal, Drákorynth, and The Leviathans)"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "87fe2d76e984de33",
+  "lastOpenFiles": [
+    "Veils of Elysia Table of Contents.md",
+    "The Magicianeer's Compendium - The Magi Rifle.md",
+    "Veils of Elysia-A Hybrid Grand Strategy & RPG System.md",
+    "Anchor Runes.md",
+    "Cosmic/Gravity.md",
+    "Crystal/Force.md",
+    "Grand Strategy/RPG/Simulation Game Development.md",
+    "Rage/Emotion.md",
+    "Classes.md",
+    "Enchanter.md",
+    "Economancer.md",
+    "Untitled.base",
+    "Lands.md",
+    "Races of Elysia.md",
+    "Nightblade.md",
+    "Shade.md",
+    "Saboteur.md",
+    "Ghostwalker.md",
+    "Dragoon.md",
+    "Stormrider.md",
+    "Landbreaker.md",
+    "Skyknight.md",
+    "Cursebinder.md",
+    "Mindreaper.md",
+    "Hexblade.md",
+    "Plaguemaster.md",
+    "Archivist.md",
+    "Rage",
+    "Crystal",
+    "Cosmic",
+    "Toxin",
+    "Untitled.canvas",
+    "Untitled 1.canvas",
+    "Pasted image 20250522220630.png",
+    "13ec9f03-185a-4a88-9c6d-ee1628e06354.webp",
+    "2a87dbcc-9f61-4c5e-bd1c-503543757544 1.webp",
+    "2a87dbcc-9f61-4c5e-bd1c-503543757544.webp",
+    "c6bef43b-bfd9-4bce-9581-a458d33d9e84.webp",
+    "Grand Strategy/RPG",
+    "Grand Strategy",
+    "20250331_114223.jpg",
+    "20250331_113848.jpg",
+    "20250331_105123.jpg",
+    "Pasted image 20241117181125.png",
+    "Pasted image 20241117132937.png"
+  ]
+}

@@ -1,0 +1,2 @@
+# The Big Book of Small Python Projects - Workshop
+# Uses stdlib

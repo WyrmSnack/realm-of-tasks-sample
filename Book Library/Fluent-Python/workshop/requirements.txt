@@ -1,0 +1,5 @@
+# Fluent Python - Workshop Dependencies
+# Install with: pip install -r requirements.txt
+
+# No special deps; uses stdlib. Optional for type checking:
+# mypy>=1.0.0

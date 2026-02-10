@@ -1,0 +1,209 @@
+# Cursor Rules for High-Performance Python Development
+
+## Core Principles
+
+When generating Python code for the Isorythm platform, always follow these high-performance Python principles and best practices:
+
+### 1. Data Structure Selection
+
+**Use Sets for Membership Testing:**
+- Always use sets (`{}`) instead of lists (`[]`) for membership testing (`in` operator)
+- Sets provide O(1) lookup time vs O(n) for lists
+- Example: `if item in valid_set:` not `if item in valid_list:`
+
+**Use Dictionaries for O(1) Lookups:**
+- Create dictionaries for frequent lookups by key
+- Use dict comprehensions instead of loops when building dictionaries
+- Example: `{key: value for item in items}` not `dict[key] = value` in loops
+
+**Choose Appropriate Collections:**
+- Lists: Ordered sequences, frequent appends/inserts
+- Tuples: Immutable sequences, memory-efficient
+- Sets: Unordered, unique items, fast membership
+- Dicts: Key-value pairs, fast lookups
+
+### 2. Algorithmic Complexity
+
+**Early Returns:**
+- Use early returns to avoid unnecessary processing
+- Check conditions and return early when possible
+- Reduces execution time and improves readability
+
+**Avoid Nested Loops:**
+- Prefer O(n) or O(log n) algorithms over O(n²)
+- Use built-in functions (map, filter, comprehensions) when possible
+- Consider using sets/dicts to reduce nested iterations
+
+**Efficient Iteration:**
+- Use generator expressions for large datasets
+- Prefer list/dict comprehensions over loops when building collections
+- Use `itertools` for complex iteration patterns
+
+### 3. Database Query Optimization
+
+**Eager Loading:**
+- Use SQLAlchemy's `selectinload` or `joinedload` for related objects
+- Reduce database round trips by loading relationships in single queries
+- Example: `.options(selectinload(Model.relationship))`
+
+**Batch Queries:**
+- Use `.in_()` for multiple ID lookups instead of individual queries
+- Create lookup dictionaries (agent_map, task_map) for O(1) access
+- Minimize database queries in loops
+
+**Query Optimization:**
+- Use `select()` statements with explicit options
+- Avoid N+1 query problems
+- Use database indexes effectively
+
+### 4. Memory Efficiency
+
+**Generators for Large Data:**
+- Use generator functions (`yield`) for large datasets
+- Prefer generator expressions over list comprehensions for large data
+- Stream data when possible instead of loading entirely into memory
+
+**Lazy Evaluation:**
+- Use generators and iterators for lazy evaluation
+- Convert to lists only when necessary
+- Use `itertools` for memory-efficient operations
+
+**Memory-Aware Data Structures:**
+- Use NumPy arrays for numeric data when appropriate
+- Consider sparse matrices for mostly-zero data
+- Use appropriate data types (int32 vs int64)
+
+### 5. Code Patterns
+
+**Dict Comprehensions:**
+- Always prefer dict comprehensions over loop + dict[key] = value
+- More readable and often faster
+- Example: `{k: v for k, v in items}`
+
+**List Comprehensions:**
+- Use list comprehensions for simple transformations
+- More Pythonic and often faster than loops
+- Keep comprehensions readable (avoid excessive nesting)
+
+**Early Validation:**
+- Validate inputs early and return early on errors
+- Avoid processing invalid data
+- Use guard clauses for cleaner code flow
+
+### 6. Python Best Practices
+
+**Type Hints:**
+- Always include type hints for function parameters and return types
+- Use `from __future__ import annotations` for forward references
+- Example: `def process(data: Dict[str, Any]) -> List[int]:`
+
+**Error Handling:**
+- Use specific exception types
+- Handle errors at appropriate levels
+- Provide meaningful error messages
+
+**Code Organization:**
+- Keep functions focused and single-purpose
+- Use meaningful variable names
+- Document complex logic with comments
+
+**Performance-Critical Sections:**
+- Profile before optimizing
+- Use `timeit` for micro-benchmarks
+- Use `cProfile` for function-level profiling
+- Measure before and after optimizations
+
+### 7. Specific Patterns for Isorythm
+
+**Workflow Compilation:**
+- Use dict comprehensions for agent_map and task_map
+- Build dependencies using dict comprehensions
+- Early validation returns for empty inputs
+
+**Database Operations:**
+- Always use eager loading for workflow.tasks relationship
+- Create agent_map for O(1) agent lookups
+- Batch queries when loading multiple entities
+
+**Validation:**
+- Use constant sets for validation checks
+- Convert list membership tests to set membership
+- Cache validation results when appropriate
+
+### 8. Testing and Profiling
+
+**Performance Tests:**
+- Include performance benchmarks in test suites
+- Test with realistic data sizes (10, 50, 100, 500+ items)
+- Measure and assert performance targets
+
+**Profiling:**
+- Use `@profile_function` decorator for automatic profiling
+- Track metrics with PerformanceMetrics class
+- Identify bottlenecks before optimizing
+
+### 9. Code Review Checklist
+
+Before submitting code, verify:
+- [ ] Sets used for membership testing (not lists)
+- [ ] Dict comprehensions used (not loops)
+- [ ] Early returns implemented where appropriate
+- [ ] Database queries optimized (eager loading, batching)
+- [ ] Generators used for large data
+- [ ] Type hints included
+- [ ] Performance tested with realistic data sizes
+- [ ] No unnecessary nested loops
+- [ ] Memory-efficient data structures chosen
+
+### 10. Examples
+
+**Good:**
+```python
+# Set for membership testing
+VALID_TYPES = {"workflow", "agent", "task", "tool"}
+if ref_type not in VALID_TYPES:
+    raise ValueError(f"Invalid type: {ref_type}")
+
+# Dict comprehension
+agent_map = {
+    agent_data["agent_id"]: AgentSpec(**agent_data)
+    for agent_data in agents_data
+}
+
+# Early return
+if not agents_data:
+    return WorkflowIR(validated=False, errors=["No agents"])
+
+# Eager loading
+workflow = db.execute(
+    select(Workflow).options(selectinload(Workflow.tasks))
+).scalar_one()
+```
+
+**Bad:**
+```python
+# List for membership testing (O(n))
+if ref_type not in ["workflow", "agent", "task", "tool"]:
+    raise ValueError(f"Invalid type: {ref_type}")
+
+# Loop building dict
+agent_map = {}
+for agent_data in agents_data:
+    agent_map[agent_data["agent_id"]] = AgentSpec(**agent_data)
+
+# Processing empty data
+if agents_data:
+    # ... lots of processing ...
+    return result
+else:
+    return WorkflowIR(validated=False)
+
+# Multiple queries
+workflow = db.query(Workflow).first()
+tasks = db.query(Task).filter(Task.workflow_id == workflow.id).all()
+```
+
+---
+
+**Remember:** Write code that is both performant and maintainable. Performance optimizations should not sacrifice code readability. When in doubt, profile first, then optimize based on actual bottlenecks.
+

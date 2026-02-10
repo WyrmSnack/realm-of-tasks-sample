@@ -1,0 +1,8 @@
+# Cursor Agent Workshop — Educational Workshop
+# Minimal dependencies for Jupyter notebooks
+
+jupyter>=1.0.0
+notebook>=7.0.0
+
+# Optional: for rendering Mermaid in notebooks (if available)
+# mermaid-py  # Uncomment if you want to render Mermaid via Python
